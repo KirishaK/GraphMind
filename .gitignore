@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Streamlit
+.streamlit/
+
+# SAM 2
+sam2_models/
+
+# Temp files
+temp_files/
+*.png
+*.jpg
+*.jpeg
+graph.html
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
